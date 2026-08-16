@@ -1,0 +1,46 @@
+spring:
+  application:
+    name: ai.demo.chatbot
+  datasource:
+    url: xxx
+    username: xxx
+    password: xxx
+    driver-class-name: org.postgresql.Driver
+  jpa:
+      hibernate:
+        ddl-auto: none
+        format_sql: true
+        jdbc:
+          lob:
+            non_contextual_creation: true
+        type:
+          json_format_mapper: jackson
+        naming:
+          implicit-strategy: org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl
+      database: postgresql
+      database-platform: org.hibernate.dialect.PostgreSQLDialect
+      show-sql: true
+      properties:
+        hibernate:
+          dialect: org.hibernate.dialect.PostgreSQLDialect
+
+
+confluence:
+  url: https://xxxxxx.atlassian.net/wiki
+  username: xxxxxxxxxx@gmail.com
+  token: xxxxxxxx
+
+
+
+server:
+  port: 8080
+
+
+aws:
+  region: us-east-1
+
+
+bedrock:
+  region: us-east-1
+  model-id: us.anthropic.claude-sonnet-4-20250514-v1:0
+  embedding-model-id: amazon.titan-embed-text-v2:0
